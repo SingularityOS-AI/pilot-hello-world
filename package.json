@@ -1,0 +1,9 @@
+﻿{
+  "name": "pilot-hello-world",
+  "version": "1.0.0",
+  "description": "SingularityOS Auto-deployed app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
